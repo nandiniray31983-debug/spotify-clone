@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="main-container">
+        <div class="sidebar">
+            <img src="https://commons.wikimedia.org/wiki/File:Spotify_logo_without_text.svg" alt="Spotify Logo" class="logo">
+            
+            <div class="menu">
+                <ul>
+                    <li class="active"><i class="fa-solid fa-house"></i> Home</li>
+                    <li><i class="fa-solid fa-magnifying-glass"></i> Search</li>
+                    <li><i class="fa-solid fa-book"></i> Your Library</li>
+                </ul>
+            </div>
+
+            <div class="menu playlists">
+                <h3>PLAYLISTS</h3>
+                <ul>
+                    <li><i class="fa-solid fa-square-plus"></i> Create Playlist</li>
+                    <li><i class="fa-solid fa-heart"></i> Liked Songs</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="header">
+                <div class="nav-buttons">
+                    <button><i class="fa-solid fa-chevron-left"></i></button>
+                    <button><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+                <div class="user-profile">
+                    <i class="fa-solid fa-user"></i>
+                    <span>Profile</span>
+                </div>
+            </div>
+
+            <h2>Made For You</h2>
+            <div class="card-container">
+                <div class="card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?q=80&w=300&auto=format&fit=crop" alt="Playlist Cover">
+                        <button class="play-btn"><i class="fa-solid fa-play"></i></button>
+                    </div>
+                    <h4>Daily Mix 1</h4>
+                    <p>Lofi beats to study and relax to...</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1498038432885-c6f3f1b912ee?q=80&w=300&auto=format&fit=crop" alt="Playlist Cover">
+                        <button class="play-btn"><i class="fa-solid fa-play"></i></button>
+                    </div>
+                    <h4>Rock Classics</h4>
+                    <p>The greatest rock anthems of all time.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=300&auto=format&fit=crop" alt="Playlist Cover">
+                        <button class="play-btn"><i class="fa-solid fa-play"></i></button>
+                    </div>
+                    <h4>Chill Vibes</h4>
+                    <p>Kick back and relax with these tracks.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="player-bar">
+        <div class="track-info">
+            <img src="https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?q=80&w=100&auto=format&fit=crop" alt="Current Track">
+            <div>
+                <h5>Lost in the Woods</h5>
+                <p>Lofi Dreamer</p>
+            </div>
+            <i class="fa-regular fa-heart"></i>
+        </div>
+
+        <div class="player-controls">
+            <div class="control-buttons">
+                <button><i class="fa-solid fa-shuffle"></i></button>
+                <button><i class="fa-solid fa-backward-step"></i></button>
+                <button class="main-play"><i class="fa-solid fa-circle-play"></i></button>
+                <button><i class="fa-solid fa-forward-step"></i></button>
+                <button><i class="fa-solid fa-repeat"></i></button>
+            </div>
+            <div class="progress-bar-container">
+                <span>1:23</span>
+                <div class="progress-bar">
+                    <div class="progress"></div>
+                </div>
+                <span>3:45</span>
+            </div>
+        </div>
+
+        <div class="volume-controls">
+            <i class="fa-solid fa-microphone"></i>
+            <i class="fa-solid fa-list"></i>
+            <i class="fa-solid fa-volume-high"></i>
+            <div class="volume-bar">
+                <div class="volume-progress"></div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
